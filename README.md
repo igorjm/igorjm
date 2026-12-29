@@ -18,8 +18,8 @@ I lead end-to-end delivery across frontend and backend — currently at **Cognyt
 | Domain | Impact |
 |--------|--------|
 | **Intelligence analytics** (Cognyte) | Java, Spring Boot, React · −25% processing time · AI assistant adopted as a global product line |
-| **EdTech** (Konviva) | Custom React interfaces, theme systems, cross-functional delivery |
-| **Healthcare** (Animati) | Radiology imaging & reporting platforms |
+| **Ed-Tech** (Konviva) | Custom React interfaces, theme systems, cross-functional delivery |
+| **Health-Tech** (Animati) | Radiology imaging & reporting platforms |
 
 I care about **performance, clarity, and measurable outcomes** — and about mentoring engineers along the way.
 
